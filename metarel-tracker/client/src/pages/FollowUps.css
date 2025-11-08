@@ -1,0 +1,204 @@
+.followups-page {
+  width: 100%;
+}
+
+.followup-form-container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.followup-form h3 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+}
+
+.followup-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.followup-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.filter-tabs button {
+  padding: 1rem 2rem;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filter-tabs button:hover {
+  color: #333;
+}
+
+.filter-tabs button.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.followups-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.followup-item {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s;
+  border-left: 4px solid #667eea;
+}
+
+.followup-item:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.followup-item.completed {
+  opacity: 0.7;
+  border-left-color: #2e7d32;
+}
+
+.followup-item.overdue {
+  border-left-color: #ff4757;
+  background-color: #fff5f5;
+}
+
+.followup-main {
+  display: flex;
+  gap: 2rem;
+  flex: 1;
+}
+
+.followup-date-time {
+  min-width: 150px;
+  padding-right: 2rem;
+  border-right: 2px solid #f0f0f0;
+}
+
+.followup-date-time .date {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.followup-date-time .time {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.overdue-badge {
+  background-color: #ff4757;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.completed-badge {
+  background-color: #2e7d32;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.followup-details h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.followup-details p {
+  margin: 0.5rem 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.followup-details .notes {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+  font-style: italic;
+  color: #555;
+}
+
+.completed-date {
+  color: #2e7d32 !important;
+  font-weight: 500;
+}
+
+.followup-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.btn-complete {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.btn-complete:hover {
+  background-color: #1b5e20;
+}
+
+@media (max-width: 768px) {
+  .followup-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .followup-main {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .followup-date-time {
+    border-right: none;
+    border-bottom: 2px solid #f0f0f0;
+    padding-right: 0;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .followup-actions {
+    width: 100%;
+    justify-content: flex-end;
+    margin-top: 1rem;
+  }
+
+  .followup-form .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,74 @@
+.owners-page {
+  width: 100%;
+}
+
+.owners-table-container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.owners-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.owners-table th {
+  text-align: left;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #e0e0e0;
+  white-space: nowrap;
+}
+
+.owners-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.owners-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.status-select {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.status-select.status-available {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border-color: #2e7d32;
+}
+
+.status-select.status-sold,
+.status-select.status-rented {
+  background-color: #ffebee;
+  color: #c62828;
+  border-color: #c62828;
+}
+
+.status-select.status-on-hold {
+  background-color: #fff3e0;
+  color: #f57c00;
+  border-color: #f57c00;
+}
+
+@media (max-width: 768px) {
+  .owners-table {
+    font-size: 0.9rem;
+  }
+
+  .owners-table th,
+  .owners-table td {
+    padding: 0.5rem;
+  }
+}
+
